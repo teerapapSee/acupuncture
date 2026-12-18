@@ -1,0 +1,42 @@
+<select style="width:300px;margin-left:180px;" name="selectmainbord2" id="selectmainbord2">
+<?php 
+	include("../main/connectdb.php");	
+	conndb();
+	$numfrist = 0;
+	$bord = "SELECT * FROM  main_disease WHERE visitable = '0' AND Group_ID ='".$_GET["id"]."';";
+	$querybord =  mysql_query($bord) or die ("Error Query [".$bord."]");
+	while($resultBord = mysql_fetch_array($querybord)){
+		$ckpoit = true;
+		$bord2 = "SELECT * FROM disease_acupuncture WHERE Main_ID = '".$resultBord["Main_ID"]."'";
+		$querybord2 =  mysql_query($bord2) or die ("Error Query [".$bord2."]");
+		while($resultBord2 = mysql_fetch_array($querybord2)){
+			$ckpoit = false;
+			break;
+		}
+		if($ckpoit){
+?>
+	<option value="<?php echo($resultBord["Main_ID"]); ?>"><?php echo($resultBord["Main_Name"]); ?></option>         	
+<?php
+			$numfrist++;
+		}		
+	}
+	if($numfrist==0){
+?>
+	<option value="0">ไม่มีรายชื่อโรคหรือลบจุดเก่าก่อน</option>
+<?php
+	}
+?>
+</select><br /><br />
+<?php
+if($numfrist!=0){
+?>
+<div style="text-align:left">
+<font style="font-size:36px;margin-left:50px;">ใส่จำนวนจุดที่ต้องการเพิ่ม </font><br /><br />
+</div>
+
+<input type="text" style="width:300px;margin-left:190px;" name="editbordtext" id="editbordtext" placeholder="ใสจำนวนจุด"/>
+<br />
+<a class="submit" style="margin-left:200px;margin-left:180px;" onclick="senddatapoitadd()">เพิ่มข้อมูล</a>
+<?php
+}
+?>

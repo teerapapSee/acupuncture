@@ -1,0 +1,434 @@
+@charset "utf-8";
+@font-face {
+ 	font-family: "MAX_PINJOHN_V2";
+ 	src: url(../font/MAX_PINJOHN_V2.ttf); 
+}
+.columFoot2{
+	word-wrap:break-word;
+	overflow:hidden;
+	width:300px;
+	height:110px;
+	display:inline-block;
+	font-family: "MAX_PINJOHN_V2";
+	padding-left:20px;
+	padding-top:20px;
+}
+#LastFoot2{	
+	word-wrap:break-word;
+	overflow:hidden;
+	width:980px;
+	height:100px;
+	display:inline-block;
+	font-family: "MAX_PINJOHN_V2";
+	padding-left:20px;
+	margin-top:-15px;
+}
+.fileUpload {
+	position: relative;
+	top:20px;
+	overflow: hidden;
+	margin: 5px;
+	-moz-box-shadow: 0px 10px 14px -7px #3e7327;
+	-webkit-box-shadow: 0px 10px 14px -7px #3e7327;
+	box-shadow: 0px 10px 14px -7px #3e7327;
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #77b55a), color-stop(1, #72b352));
+	background:-moz-linear-gradient(top, #77b55a 5%, #72b352 100%);
+	background:-webkit-linear-gradient(top, #77b55a 5%, #72b352 100%);
+	background:-o-linear-gradient(top, #77b55a 5%, #72b352 100%);
+	background:-ms-linear-gradient(top, #77b55a 5%, #72b352 100%);
+	background:linear-gradient(to bottom, #77b55a 5%, #72b352 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#77b55a', endColorstr='#72b352',GradientType=0);
+	background-color:#77b55a;
+	-moz-border-radius:8px;
+	-webkit-border-radius:8px;
+	border-radius:8px;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family: "MAX_PINJOHN_V2";
+	font-size:16px;
+	font-weight:bold;
+	padding:13px 32px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #5b8a3c;
+}
+.fileUpload input.upload {
+	position: absolute;
+	top: 0;
+	right: 0;
+	margin: 0;
+	padding: 0;
+	font-size: 20px;
+	cursor: pointer;
+	opacity: 0;
+	filter: alpha(opacity=0);
+}
+.fileUpload:hover {
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #44c767), color-stop(1, #5cbf2a));
+	background:-moz-linear-gradient(top, #44c767 5%, #5cbf2a 100%);
+	background:-webkit-linear-gradient(top, #44c767 5%, #5cbf2a 100%);
+	background:-o-linear-gradient(top, #44c767 5%, #5cbf2a 100%);
+	background:-ms-linear-gradient(top, #44c767 5%, #5cbf2a 100%);
+	background:linear-gradient(to bottom, #44c767 5%, #5cbf2a 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#44c767', endColorstr='#5cbf2a',GradientType=0);
+	background-color:#44c767;
+}
+.fileUpload:active {
+	
+	background:-webkit-gradient(linear, left top, left bottom, color-stop(0.05, #4f992b), color-stop(1, #478c24));
+	background:-moz-linear-gradient(top, #4f992b 5%, #478c24 100%);
+	background:-webkit-linear-gradient(top, #4f992b 5%, #478c24 100%);
+	background:-o-linear-gradient(top, #4f992b 5%, #478c24 100%);
+	background:-ms-linear-gradient(top, #4f992b 5%, #478c24 100%);
+	background:linear-gradient(to bottom, #4f992b 5%, #478c24 100%);
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#4f992b', endColorstr='#478c24',GradientType=0);
+	background-color:#4f992b;
+}
+#contentBord{
+	width:1000px;
+	height:auto;
+	padding-bottom:100px;
+	border-radius: 0px 0px 24px 24px;
+	-moz-border-radius: 0px 0px 24px 24px;
+	-webkit-border-radius: 0px 0px 24px 24px;
+	background: rgba(217,204,59,1);
+	background: -moz-linear-gradient(left, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	background: -webkit-gradient(left top, right top, color-stop(0%, rgba(217,204,59,1)), color-stop(29%, rgba(219,208,88,1)), color-stop(52%, rgba(224,215,112,1)), color-stop(73%, rgba(219,208,88,1)), color-stop(100%, rgba(217,204,59,1)));
+	background: -webkit-linear-gradient(left, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	background: -o-linear-gradient(left, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	background: -ms-linear-gradient(left, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	background: linear-gradient(to right, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#d9cc3b', endColorstr='#d9cc3b', GradientType=1 );
+	-webkit-box-shadow: 3px 13px 44px 6px rgba(217,157,37,1);
+	-moz-box-shadow: 3px 13px 44px 6px rgba(217,157,37,1);
+	box-shadow: 3px 13px 44px 6px rgba(217,157,37,1);
+}
+.fontTopic{
+	position:relative;
+	left:-335px;
+	top:-20px;
+}
+#findTopic{
+	display:inline-block;
+	cursor:pointer;
+	width:100px;
+	height:50px;
+	border-radius: 10px 10px 10px 10px;
+	-moz-border-radius: 10px 10px 10px 10px;
+	-webkit-border-radius: 10px 10px 10px 10px;
+	background: rgba(250,183,100,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(255,146,10,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(250,183,100,1)), color-stop(100%, rgba(255,146,10,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(255,146,10,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(255,146,10,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(255,146,10,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(250,183,100,1) 0%, rgba(255,146,10,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#fab764', endColorstr='#ff920a', GradientType=1 );
+}
+#findTopic:hover{
+	background: rgba(250,183,100,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(230,129,5,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(250,183,100,1)), color-stop(100%, rgba(230,129,5,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(230,129,5,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(230,129,5,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(230,129,5,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(250,183,100,1) 0%, rgba(230,129,5,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#fab764', endColorstr='#e68105', GradientType=1 );
+}
+#findTopic:active{
+	background: rgba(250,183,100,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(207,60,6,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(250,183,100,1)), color-stop(100%, rgba(207,60,6,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(207,60,6,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(207,60,6,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(250,183,100,1) 0%, rgba(207,60,6,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(250,183,100,1) 0%, rgba(207,60,6,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#fab764', endColorstr='#cf3c06', GradientType=1 );
+}
+#newTopic{
+	display:inline-block;
+	cursor:pointer;
+	width:100px;
+	height:50px;
+	border-radius: 10px 10px 10px 10px;
+	-moz-border-radius: 10px 10px 10px 10px;
+	-webkit-border-radius: 10px 10px 10px 10px;
+	background: rgba(147,206,222,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(147,206,222,1)), color-stop(41%, rgba(117,189,209,1)), color-stop(100%, rgba(73,165,191,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+background: radial-gradient(ellipse at center, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#93cede', endColorstr='#49a5bf', GradientType=1 );
+}
+#newTopic:hover{
+	background: rgba(147,206,222,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(147,206,222,1)), color-stop(41%, rgba(71,169,196,1)), color-stop(100%, rgba(40,150,181,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#93cede', endColorstr='#2896b5', GradientType=1 );
+}
+#newTopic:active{
+	background: rgba(146,165,221,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(146,165,221,1)), color-stop(41%, rgba(70,101,195,1)), color-stop(100%, rgba(39,75,180,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#92a5dd', endColorstr='#274bb4', GradientType=1 );
+}
+#byAuthor{
+	width:20px;
+	height:20px;
+	display:inline-block;
+	margin-left:-410px;
+	margin-right:50px;
+}
+#allBord{
+	width:20px;
+	height:20px;
+	display:inline-block;
+	margin-right:50px;
+}
+#keyWord{
+	width:20px;
+	height:20px;
+	display:inline-block;
+	margin-right:50px;
+}
+#byID{
+	width:20px;
+	height:20px;
+	display:inline-block;
+	margin-right:50px;
+}
+#SortDate{
+	width:20px;
+	height:20px;
+	display:inline-block;
+	margin-left:-220px;
+	margin-right:50px;
+}
+#SortName{
+	width:20px;
+	height:20px;
+	display:inline-block;
+	margin-right:50px;
+}
+.sort{
+	width:20px;
+	height:20px;
+	display:inline-block;
+	margin-right:50px;
+}
+#contentToppicBrod{
+	overflow-y: auto;
+	width:1000px;
+	height:740px;
+	font-family: "MAX_PINJOHN_V2";
+	background: rgba(163,184,101,1);
+	background: -moz-linear-gradient(top, rgba(163,184,101,1) 0%, rgba(66,130,2,1) 100%);
+	background: -webkit-gradient(left top, left bottom, color-stop(0%, rgba(163,184,101,1)), color-stop(100%, rgba(66,130,2,1)));
+	background: -webkit-linear-gradient(top, rgba(163,184,101,1) 0%, rgba(66,130,2,1) 100%);
+	background: -o-linear-gradient(top, rgba(163,184,101,1) 0%, rgba(66,130,2,1) 100%);
+	background: -ms-linear-gradient(top, rgba(163,184,101,1) 0%, rgba(66,130,2,1) 100%);
+	background: linear-gradient(to bottom, rgba(163,184,101,1) 0%, rgba(66,130,2,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a3b865', endColorstr='#428202', GradientType=0 );
+}
+#contentToppicBrod table {
+    border-collapse: collapse;
+	font-size:20px;
+    width: 100%;
+}
+#contentToppicBrod table tr th,#contentToppicBrod table tr td{
+    text-align: center;
+    padding: 8px;
+}
+.rowData{    
+   	cursor:pointer;
+}
+.rowData:active{
+	opacity:0.5;
+}
+#contentToppicBrod table tr:nth-child(even){
+	background-color: #f2f2f2
+}
+#contentToppicBrod table tr th {    
+    color: white;
+	background: #74890c;
+}
+.scrollCss::-webkit-scrollbar-track
+{
+	-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+	border-radius: 10px;
+	background: rgba(173,219,37,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(173,219,37,1)), color-stop(100%, rgba(119,209,35,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#addb25', endColorstr='#77d123', GradientType=1 );	
+}
+.scrollCss::-webkit-scrollbar
+{
+	width: 12px;
+	background: rgba(173,219,37,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(173,219,37,1)), color-stop(100%, rgba(119,209,35,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(173,219,37,1) 0%, rgba(119,209,35,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#addb25', endColorstr='#77d123', GradientType=1 );	
+}
+.scrollCss::-webkit-scrollbar-thumb
+{
+	border-radius: 10px;
+	-webkit-box-shadow: inset 0 0 6px rgba(0,0,0,.3);
+	background: rgba(125,237,98,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(125,237,98,1) 0%, rgba(139,199,84,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(125,237,98,1)), color-stop(100%, rgba(139,199,84,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(125,237,98,1) 0%, rgba(139,199,84,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(125,237,98,1) 0%, rgba(139,199,84,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(125,237,98,1) 0%, rgba(139,199,84,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(125,237,98,1) 0%, rgba(139,199,84,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7ded62', endColorstr='#8bc754', GradientType=1 );
+}
+.force-overflow
+{
+	min-height: 450px;	
+}
+#hirachyBord{
+	text-align:left;
+	position:relative;
+	top:25px;
+	left:50px;	
+}
+#hirachyBord .fontTop{	
+	display:inline-block;
+	max-width:300px;
+	overflow:hidden;
+	font-size:28px;
+	margin-right:15px;
+	max-height:30px;
+}
+#hirachyBord div{	
+	display:inline-block;
+	font-size:28px;
+	margin-right:15px;
+}
+#hirachyBord .fontTop:hover{	
+	cursor:pointer;
+	color: #616161;
+	text-shadow: #e0e0e0 1px 1px 0;
+	font-size:28px;
+	margin-right:15px;
+}
+.bordContent{
+	text-align:left;
+	padding:30px 30px 30px 30px;
+	overflow:hidden;
+	width:700px;
+	word-wrap:break-word;
+	border-radius: 26px 26px 26px 26px;
+	-moz-border-radius: 26px 26px 26px 26px;
+	-webkit-border-radius: 26px 26px 26px 26px;
+	background: rgba(164,179,87,1);
+	background: -moz-linear-gradient(45deg, rgba(164,179,87,1) 0%, rgba(117,137,12,1) 100%);
+	background: -webkit-gradient(left bottom, right top, color-stop(0%, rgba(164,179,87,1)), color-stop(100%, rgba(117,137,12,1)));
+	background: -webkit-linear-gradient(45deg, rgba(164,179,87,1) 0%, rgba(117,137,12,1) 100%);
+	background: -o-linear-gradient(45deg, rgba(164,179,87,1) 0%, rgba(117,137,12,1) 100%);
+	background: -ms-linear-gradient(45deg, rgba(164,179,87,1) 0%, rgba(117,137,12,1) 100%);
+	background: linear-gradient(45deg, rgba(164,179,87,1) 0%, rgba(117,137,12,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a4b357', endColorstr='#75890c', GradientType=1 );
+}
+.imUse{
+	display:inline-block;
+	margin-right:50px;
+	width:100px;
+	height:100px;
+	overflow:hidden;
+	border-radius: 200px 200px 200px 200px;
+	-moz-border-radius: 200px 200px 200px 200px;
+	-webkit-border-radius: 200px 200px 200px 200px;
+	border: 0px solid #000000;
+}
+.autor{
+	display:inline-block;
+	position:relative;
+	top:-10px;
+	text-align:left;
+	font-size:28px;
+}
+.contentTopic{
+	width:100%;
+	font-size:48px;
+	word-wrap:break-word;
+}
+.contentOfBrod{
+	width:100%;
+	font-size:28px;
+	word-wrap:break-word;
+}
+.tap{
+	margin-left:100px;
+}
+.imBord{
+	font-size:28px;
+	word-wrap:break-word;
+	width:240px;
+	display:inline-block;
+	margin-right:26px;
+	margin-bottom:10px;
+}
+.dimUse{
+	cursor:pointer;
+	display:none;
+	padding:10px 10px 10px 10px;width:80px;
+	height:80px;
+	margin-right:50px;
+	overflow:hidden;
+	border-radius: 200px 200px 200px 200px;
+	-moz-border-radius: 200px 200px 200px 200px;
+	-webkit-border-radius: 200px 200px 200px 200px;
+	background: rgba(192,224,97,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(192,224,97,1) 0%, rgba(108,214,8,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(192,224,97,1)), color-stop(100%, rgba(108,214,8,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(192,224,97,1) 0%, rgba(108,214,8,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(192,224,97,1) 0%, rgba(108,214,8,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(192,224,97,1) 0%, rgba(108,214,8,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(192,224,97,1) 0%, rgba(108,214,8,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#c0e061', endColorstr='#6cd608', GradientType=1 );
+}
+.dimUse:active{
+	background: rgba(192,224,97,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(192,224,97,1) 0%, rgba(66,130,2,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(192,224,97,1)), color-stop(100%, rgba(66,130,2,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(192,224,97,1) 0%, rgba(66,130,2,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(192,224,97,1) 0%, rgba(66,130,2,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(192,224,97,1) 0%, rgba(66,130,2,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(192,224,97,1) 0%, rgba(66,130,2,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#c0e061', endColorstr='#428202', GradientType=1 );
+}
+.dimUse font{
+	font-size:30px;position:relative;top:25px;margin-left:4px
+}
+#page{
+	font-size:28px;
+}
+#page a{
+	font-family: "MAX_PINJOHN_V2";
+	font-size:28px;
+	cursor:pointer;
+	text-decoration:none;
+}
+#page a:hover{
+	color: #616161;
+	text-shadow: #e0e0e0 1px 1px 0;
+}

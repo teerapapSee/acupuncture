@@ -1,0 +1,68 @@
+@charset "utf-8";
+@font-face {
+ 	font-family: "MAX_PINJOHN_V2";
+ 	src: url(../font/MAX_PINJOHN_V2.ttf); 
+}
+#contentBord{
+	font-family: "MAX_PINJOHN_V2";
+	width:1000px;
+	height:auto;
+	padding-bottom:100px;
+	border-radius: 0px 0px 24px 24px;
+	-moz-border-radius: 0px 0px 24px 24px;
+	-webkit-border-radius: 0px 0px 24px 24px;
+	background: rgba(217,204,59,1);
+	background: -moz-linear-gradient(left, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	background: -webkit-gradient(left top, right top, color-stop(0%, rgba(217,204,59,1)), color-stop(29%, rgba(219,208,88,1)), color-stop(52%, rgba(224,215,112,1)), color-stop(73%, rgba(219,208,88,1)), color-stop(100%, rgba(217,204,59,1)));
+	background: -webkit-linear-gradient(left, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	background: -o-linear-gradient(left, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	background: -ms-linear-gradient(left, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	background: linear-gradient(to right, rgba(217,204,59,1) 0%, rgba(219,208,88,1) 29%, rgba(224,215,112,1) 52%, rgba(219,208,88,1) 73%, rgba(217,204,59,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#d9cc3b', endColorstr='#d9cc3b', GradientType=1 );
+	-webkit-box-shadow: 3px 13px 44px 6px rgba(217,157,37,1);
+	-moz-box-shadow: 3px 13px 44px 6px rgba(217,157,37,1);
+	box-shadow: 3px 13px 44px 6px rgba(217,157,37,1);
+}
+#newTopic{
+	display:inline-block;
+	cursor:pointer;
+	width:100px;
+	height:50px;
+	border-radius: 10px 10px 10px 10px;
+	-moz-border-radius: 10px 10px 10px 10px;
+	-webkit-border-radius: 10px 10px 10px 10px;
+	background: rgba(147,206,222,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(147,206,222,1)), color-stop(41%, rgba(117,189,209,1)), color-stop(100%, rgba(73,165,191,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+background: radial-gradient(ellipse at center, rgba(147,206,222,1) 0%, rgba(117,189,209,1) 41%, rgba(73,165,191,1) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#93cede', endColorstr='#49a5bf', GradientType=1 );
+}
+#newTopic:hover{
+	background: rgba(147,206,222,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(147,206,222,1)), color-stop(41%, rgba(71,169,196,1)), color-stop(100%, rgba(40,150,181,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(147,206,222,1) 0%, rgba(71,169,196,1) 41%, rgba(40,150,181,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#93cede', endColorstr='#2896b5', GradientType=1 );
+}
+#newTopic:active{
+	background: rgba(146,165,221,1);
+	background: -moz-radial-gradient(center, ellipse cover, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%, rgba(146,165,221,1)), color-stop(41%, rgba(70,101,195,1)), color-stop(100%, rgba(39,75,180,1)));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	background: radial-gradient(ellipse at center, rgba(146,165,221,1) 0%, rgba(70,101,195,1) 41%, rgba(39,75,180,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#92a5dd', endColorstr='#274bb4', GradientType=1 );
+}
+.fontTopic{
+	position:relative;
+	left:-335px;
+	top:0px;
+}
+
